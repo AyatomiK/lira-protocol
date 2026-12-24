@@ -2,6 +2,7 @@ LIRA Tweaker uses these open-source works:
 
 Reclaim, MIT License, Copyright (c) Jonas Laux
 butterchurn, MIT License, Copyright (c) Jordan Berg
+mp4-muxer, MIT License, Copyright (c) 2023 Vanilagy
 Prism Download Manager (engine, modified), MIT License, Copyright (c) 2026 Jan Sechovec and Prism contributors
 rqbit / librqbit (torrents; librqbit-tracker-comms is modified: IPv4 fallback), Apache License 2.0, Copyright (c) Igor Katson, full text below
 

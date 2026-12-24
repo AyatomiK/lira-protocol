@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-24",
+  "nvidia": {
+    "groups": [
+      { "gpu": "RTX (20|30|40|50)\\d0|GTX 16\\d0", "name": "RTX 20–50 і GTX 16", "best": "610.88", "why": "Гравці найчастіше називають його стабільним і повертаються саме на нього", "src": ["https://nvidiareview.com/most-stable-nvidia-driver/", "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/"] },
+      { "gpu": "GTX (7[45]0|9\\d0|10\\d0)|GT 10[13]0|TITAN (V|X)", "name": "GTX 700, 900 і 10", "best": "582.78", "why": "Остання версія із захистом для цих карт. Нових ігрових драйверів NVIDIA для них не робить", "src": ["https://videocardz.com/newz/nvidia-releases-geforce-582-78-security-driver-for-gtx-700-900-and-10-series-gpus"] }
+    ],
+    "bad": {
+      "621.47": { "why": "Чорний екран, вильоти з трасуванням променів і в іграх на Unreal Engine 5", "src": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/" },
+      "621.40": { "why": "Чорний екран і мерехтіння", "src": "https://www.tweaktown.com/news/114936/nvidia-geforce-driver-621-40-fixes-ssd-write-issues-but-users-are-now-reporting-black-screens-and-flickering/index.html" },
+      "621.35": { "why": "Чорний екран на весь екран і перезавантаження по колу", "src": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593169/announcing-geforce-hotfix-driver-62135-released-11/" },
+      "621.24": { "why": "Постійно пише службові файли на SSD", "src": "https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html" },
+      "621.14": { "why": "Постійно пише службові файли на SSD", "src": "https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html" },
+      "621.01": { "why": "Відео зависає або екран чорніє під час перегляду. NVIDIA підтвердила помилку", "src": "https://hwbusters.com/news/geforce-621-01-driver-bug-freezes-video-playback-and-blanks-screens-nvidia-confirms/" }
+    },
+    "warn": {
+      "617.42": { "why": "Частина гравців радить його, але є скарги на чорний екран через DisplayPort", "src": "https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/" }
+    }
+  },
+  "amd": { "best": "26.12.1", "why": "Рекомендований самою AMD. Можливі вильоти: Black Flag на RX 7000, Modern Warfare 4 на RX 9000", "src": "https://www.eteknix.com/downloads/amd-radeon/26-12-1/" },
+  "intel": { "best": "32.0.101.9261", "why": "Остання перевірена версія для Arc. У Path of Exile 2 можливі артефакти", "src": "https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql" }
+}

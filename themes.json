@@ -1,0 +1,141 @@
+{
+ "v": 1,
+ "themes": [
+  {
+   "id": "zyma",
+   "name": "Сталева зима",
+   "base": "#07061a",
+   "panel": "#171245",
+   "main": "#6a52f5",
+   "deep": "#3a2bb8",
+   "light": "#86b4ff",
+   "heat": "#ffb52e",
+   "fx": "snow",
+   "by": "Lira Protocol",
+   "wall": {
+    "file": "lira-live-zyma.mp4",
+    "sha": "e98a4d67ab03b2fe08ac86ea733dc7dfe44f217b754ed0e987cc2f32f58ef01a"
+   }
+  },
+  {
+   "id": "vesna",
+   "name": "Неоновий дощ",
+   "base": "#060a1c",
+   "panel": "#101f4a",
+   "main": "#5b55f0",
+   "deep": "#2c36b0",
+   "light": "#43d3f0",
+   "heat": "#ffb52e",
+   "fx": "rain",
+   "by": "Lira Protocol",
+   "wall": {
+    "file": "lira-live-vesna.mp4",
+    "sha": "44e89d3e969a7c0b47f7263d0e2316a5e50eebec2321c091bad8b3c514d83535"
+   }
+  },
+  {
+   "id": "lito",
+   "name": "Жар",
+   "base": "#12061a",
+   "panel": "#331046",
+   "main": "#8a35e8",
+   "deep": "#5a1aa8",
+   "light": "#ff8a4a",
+   "heat": "#ffc02e",
+   "fx": "embers",
+   "by": "Lira Protocol",
+   "wall": {
+    "file": "lira-live-lito.mp4",
+    "sha": "0405476a94a14ee1c50479b6aad0b07e230668923e43cd50a2b60a1a458307e6"
+   }
+  },
+  {
+   "id": "osin",
+   "name": "Попіл",
+   "base": "#0b0714",
+   "panel": "#241a3a",
+   "main": "#7a55c0",
+   "deep": "#48307e",
+   "light": "#c0a0e8",
+   "heat": "#f09030",
+   "fx": "ash",
+   "by": "Lira Protocol",
+   "wall": {
+    "file": "lira-live-osin.mp4",
+    "sha": "c9891a4ec943338222be710bfbf3d1ff55afae088e6fbe194865eae5e86f3c67"
+   }
+  },
+  {
+   "id": "tokio",
+   "name": "Токіо 03:00",
+   "base": "#050818",
+   "panel": "#0f1a44",
+   "main": "#4a4df0",
+   "deep": "#2a2aa0",
+   "light": "#3fe0ff",
+   "heat": "#ff5a3c",
+   "fx": "rain",
+   "by": "Lira Protocol"
+  },
+  {
+   "id": "samurai",
+   "name": "Останній самурай",
+   "base": "#0d0410",
+   "panel": "#2c0c22",
+   "main": "#b03a3a",
+   "deep": "#6a1a2a",
+   "light": "#ff6a4a",
+   "heat": "#ffb52e",
+   "fx": "embers",
+   "by": "Lira Protocol"
+  },
+  {
+   "id": "shtorm",
+   "name": "Штормовий рейс",
+   "base": "#060812",
+   "panel": "#141c38",
+   "main": "#4b6bd8",
+   "deep": "#273a88",
+   "light": "#9cc4ff",
+   "heat": "#ffd04a",
+   "fx": "rain",
+   "by": "Lira Protocol"
+  },
+  {
+   "id": "obsydian",
+   "name": "Обсидіан",
+   "base": "#060509",
+   "panel": "#17141f",
+   "main": "#6b5a94",
+   "deep": "#3c3158",
+   "light": "#c9bde8",
+   "heat": "#ff8a2e",
+   "fx": "ash",
+   "by": "Lira Protocol"
+  },
+  {
+   "id": "toksyn",
+   "name": "Токсин",
+   "base": "#070510",
+   "panel": "#1a1238",
+   "main": "#7a35e0",
+   "deep": "#43189a",
+   "light": "#9cff5a",
+   "heat": "#c8ff3a",
+   "fx": "none",
+   "by": "Lira Protocol"
+  },
+  {
+   "id": "imperia",
+   "name": "Імперія",
+   "base": "#0a0510",
+   "panel": "#251038",
+   "main": "#8a2be2",
+   "deep": "#52148c",
+   "light": "#e0a8ff",
+   "heat": "#ffcf5a",
+   "fx": "embers",
+   "by": "Lira Protocol"
+  }
+ ]
+}

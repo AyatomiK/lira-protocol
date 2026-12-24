@@ -6,6 +6,8 @@
 
 **[Завантажити останню версію](../../releases/latest)**
 
+**Відео:** [усе нове в 1.3, 1.4 і 1.5](https://youtu.be/2ly2YL_Fzcg) · [усе нове в 1.1 і 1.2](https://youtu.be/4nDcK7jSYVs) · [перше знайомство](https://youtu.be/aZWi4PN5IrY) · [канал Lira Protocol](https://www.youtube.com/@lira_exe)
+
 | Файл | Що це |
 |---|---|
 | `LIRA-Tweaker-Setup.exe` | Твікер «Ліра», плеєр, голосові команди, мікшер гучності та швидкий пошук. Постав, і оновлення з'являтимуться просто в програмі |

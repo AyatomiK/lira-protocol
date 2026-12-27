@@ -1,5 +1,11 @@
 {
-  "version": "0.1.6",
-  "url": "https://raw.githubusercontent.com/AyatomiK/lira-protocol/main/browser/LIRA-Browser-Update-0.1.6.exe",
-  "sha256": "db3451ed171aca6bb66bcc8e7e02980acdc7155aaedcee9d3539f33c50329df4"
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/AyatomiK/lira-protocol/main/browser/LIRA-Browser-Update-0.2.0.exe",
+  "sha256": "36f0e084b47e094afc101fa1620977bda3220467eb102ff7f769a42263f8ba08",
+  "news": [
+    "Два сайти поруч в одній вкладці",
+    "Паролі, історія й закладки з Chrome та Firefox",
+    "Сховище паролів під замком Windows",
+    "Далі Ліра оновлюється сама"
+  ]
 }

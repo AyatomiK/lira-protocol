@@ -1,12 +1,11 @@
 {
-  "version": "0.2.1",
-  "url": "https://raw.githubusercontent.com/AyatomiK/lira-protocol/main/browser/LIRA-Browser-Update-0.2.1.exe",
-  "sha256": "a74ea0098795f6949615fc9a80864a4975595006efab3f9e5791a379d5ba02ba",
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/AyatomiK/lira-protocol/main/browser/LIRA-Browser-Update-0.3.0.exe",
+  "sha256": "fc22e2c3ba23ea2ff203c5cc37a83d21764329e7f309aa00ba0297be8b9de98f",
   "news": [
-    "Два сайти поруч в одній вкладці",
-    "Вкладку можна кинути й трохи за край вікна",
-    "Паролі, історія й закладки з Chrome та Firefox",
-    "Сховище паролів під замком Windows",
-    "Далі Ліра оновлюється сама"
+    "Ліра в магазині ігор: мітка просто в Steam та Epic Games",
+    "Де та сама гра дешевша й найнижча ціна за весь час",
+    "Чи потягне твій ПК, ще до покупки",
+    "Скаже, коли гра подешевшає до твоєї ціни"
   ]
 }

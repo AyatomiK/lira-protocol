@@ -67,6 +67,30 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 LIRA Photo uses open-source Rust libraries, among them: image-rs, resvg, moxcms, exr, zune (MIT, Apache 2.0, BSD, zlib); rav1d, BSD 2-Clause License, Copyright (c) VideoLAN and dav1d authors, https://github.com/memorysafety/rav1d; heic-decoder, MIT or Apache License 2.0, https://github.com/Multipad-cyber/heic-decoder-rust; avif-parse, Mozilla Public License 2.0, unmodified source code: https://github.com/kornelski/avif-parse
 
 Fonts Dela Gothic One, Exo 2, Stalinist One, Balsamiq Sans, Bona Nova SC, Rubik Filtered, Ponomar, Kablammo, Moderustic, Philosopher, Shantell Sans, Tektur: SIL Open Font License 1.1, https://openfontlicense.org
+Fonts of the game styles, SIL Open Font License 1.1, unmodified:
+Alegreya Sc: Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
+Balsamiq Sans: Copyright 2011 The Balsamiq Sans Project Authors (https://github.com/balsamiq/balsamiqsans)
+Cormorant Unicase: Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+Handjet: Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)
+Jura: Copyright 2019 The Jura Project Authors (https://github.com/ossobuffo/jura)
+Kurale: Copyright 2013 The Kurale Project Authors (edu@tipo.net.ar)
+Old Standard Tt: Copyright 2011 The Old Standard Project Authors (amkryukov@gmail.com)
+Oswald: Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+Playfair Display Sc: Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+Press Start 2P: Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P".
+Rubik Dirt: Copyright 2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)
+Rubik Distressed: Copyright 2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)
+Rubik Wet Paint: Copyright 2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)
+Ruslan Display: Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu, with Reserved Font Name 'Ruslan', 'Ruslan Display'.
+Russo One: Copyright (c) 2011-2012, Jovanny Lemonad (jovanny.ru), with Reserved Font Name "Russo"
+Sofia Sans Extra Condensed: Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)
+Tektur: Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)
+Unbounded: Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+Underdog: Copyright (c) 2012, Sergey Steblina (sergey@steblina.com), Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Underdog'
+Yeseva One: Copyright 2012 The Yeseva One Project Authors (lemonad@jovanny.ru), with Reserved Font Name "Yeseva".
+
+qrcode-generator 2.0.4, MIT License, Copyright (c) Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator
+jsQR 1.4.0, Apache License 2.0, https://github.com/cozmo/jsQR
 
 ----------------------------------------
 
